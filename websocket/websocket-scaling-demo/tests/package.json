@@ -8,7 +8,7 @@
     "load-test": "node performance/load_test.js"
   },
   "dependencies": {
-    "ws": "^8.14.2"
+    "ws": "^8.20.1"
   },
   "devDependencies": {},
   "keywords": [
