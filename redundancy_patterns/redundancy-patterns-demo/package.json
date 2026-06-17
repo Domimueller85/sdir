@@ -7,12 +7,12 @@
     "test": "jest tests/"
   },
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^5.2.1",
     "http-proxy-middleware": "^2.0.6",
-    "axios": "^1.6.0",
-    "ws": "^8.14.2",
+    "axios": "^1.16.0",
+    "ws": "^8.21.0",
     "redis": "^4.6.5",
-    "node-cron": "^3.0.3"
+    "node-cron": "^4.2.1"
   },
   "devDependencies": {
     "jest": "^29.7.0"
