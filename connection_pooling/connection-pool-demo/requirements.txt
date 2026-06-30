@@ -18,5 +18,5 @@ requests==2.31.0
 # Development
 pytest==7.4.3
 pytest-asyncio==0.21.1
-python-engineio>=4.8.0
-python-socketio==5.10.0
+python-engineio>=4.13.3
+python-socketio==5.16.2
